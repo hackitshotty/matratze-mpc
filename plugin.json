@@ -1,0 +1,17 @@
+{
+  "name": "MATRATZE",
+  "manufacturer": "RW BECKOM",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "REls",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/matratze-arm32.so",
+  "file64": "VST/matratze-arm64.so",
+  "description": "Semi-modular paraphonic and polyphonic synth with dual ladder filters and a BBD delay.",
+  "author": "RW BECKOM",
+  "url": "https://github.com/hackitshotty/matratze-mpc",
+  "license": "LicenseRef-NTune-Restricted-1.0"
+}

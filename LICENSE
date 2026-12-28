@@ -1,0 +1,60 @@
+N TUNE DIGITAL RECORDS FREE PLUGIN LICENSE (RESTRICTED), VERSION 1.0
+SPDX identifier used for this licence: LicenseRef-NTune-Restricted-1.0
+
+Copyright (c) 2026 Rodney Wayne Beckom / N Tune Digital Records. All rights reserved.
+
+This licence covers the plugin in this repository: its source code, its
+compiled files (for MPC hardware and for Windows), its skins, artwork, logos,
+presets and sounds (together, "the Plugin").
+
+1. FREE TO USE
+   Anyone may download, install and use the Plugin free of charge, on any
+   number of devices, for any purpose. This includes making music that you
+   sell, stream, license or release in any way. The music you make with the
+   Plugin is yours. No royalty, fee or credit is owed.
+
+2. FREE TO READ
+   Anyone may view and read the source code published in this repository.
+   GitHub's terms of service let users view and fork public repositories on
+   GitHub. That gives no rights beyond those in this licence.
+
+3. WHAT IS NOT ALLOWED WITHOUT WRITTEN PERMISSION
+   Unless the copyright holder has given you written permission, you may not:
+   a. copy, change, adapt, translate or build on the source code, skins or
+      artwork, or make other works from them;
+   b. reuse any part of the source code, skins, artwork or sounds in other
+      software, plugins, sample packs or products;
+   c. sell, rent or resell the Plugin, or include it in anything that is sold;
+   d. repost, re-upload, mirror or redistribute the Plugin's files anywhere
+      other than this repository and its releases. Sharing a link to this
+      repository or its releases page is always allowed.
+
+4. PLUGIN CATALOGS AND INSTALLERS
+   The OpenMPC catalog (open-mpc.github.io), its Plugin Manager and its
+   installers may list the Plugin, check its official release files, and
+   download and install those unchanged files onto a user's own device when
+   that user asks for it.
+
+5. OTHER PEOPLE'S COMPONENTS
+   The Plugin includes some components made by others, under their own
+   licences. They are listed in THIRD-PARTY-NOTICES.md. Those components stay
+   under their own licences, and nothing in this licence limits the rights
+   those licences give you.
+
+6. NAMES AND LOGOS
+   This licence gives no right to use the names "N Tune", "N Tune Digital
+   Records" or "RW BECKOM", the plugin names, or their logos, except to say
+   truthfully where the Plugin came from.
+
+7. THE OWNER'S RIGHTS
+   The copyright holder keeps all rights not given above, and may use, change,
+   relicense or reuse the Plugin and its code in any way.
+
+8. NO WARRANTY
+   The Plugin is provided "as is", without warranty of any kind, express or
+   implied, including the warranties of merchantability, fitness for a
+   particular purpose and non-infringement. In no event shall the copyright
+   holder be liable for any claim, damages or other liability arising from,
+   out of or in connection with the Plugin or its use.
+
+To ask for permission, open an issue in this repository.
