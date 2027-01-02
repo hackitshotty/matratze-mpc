@@ -64,3 +64,5 @@ copied, changed, reused or reposted without written permission. Full terms: [LIC
 Third-party parts: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 Copyright (c) 2026 Rodney Wayne Beckom / N Tune Digital Records.
+
+Official N Tune Digital Records plugin catalog and support: https://ntunedigitalrecords.com/plugins/
